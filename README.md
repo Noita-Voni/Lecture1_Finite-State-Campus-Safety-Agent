@@ -1,4 +1,4 @@
-# Campus Safety Agent — Rational Agent Design
+# Campus Safety Agent Rational Agent Design
 
 This project demonstrates rational agency using a 2D campus patrol simulation. A guard
 robot moves through a campus environment, receives percepts from its surroundings, and
@@ -119,13 +119,13 @@ recently detected, whether it is actively investigating, and how many steps have
 without a threat percept.
 
 ```
-                    ┌─────────────────────────────┐
+                    ┌───────────────────────────── ┐
                     │       Internal State         │
-Percept ──► Update ─┤  threat_seen = True/False   ├─► Decision Rules ──► Action
+Percept ──► Update ─┤  threat_seen = True/False    ├─► Decision Rules ──► Action
                     │  investigating = True/False  │
                     │  consecutive_clear = 0..N    │
                     │  recharge_needed = True/False│
-                    └─────────────────────────────┘
+                    └───────────────────────────── ┘
 ```
 
 ```python
